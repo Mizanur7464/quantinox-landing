@@ -1,0 +1,10 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Dependencies (not used, but just in case)
+node_modules/
+
+# Build / temp artifacts
+*.zip
+preview-*.png
